@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Nova highlight covers: pick your favourites</title>
-<meta name="description" content="Choose the icons, icon style and background for the Nova by Ambitio Instagram highlight covers, then copy your selection and send it back.">
+<title>Highlight covers: pick your favourites</title>
+<meta name="description" content="Choose the icons, icon style and background for the Nova and Ambitio Instagram highlight covers, then copy your selection and send it back.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
@@ -25,7 +25,7 @@ h1{font-size:clamp(28px,4.4vw,42px);line-height:1.08;font-weight:500;letter-spac
 .look{position:sticky;top:16px}
 h2{font-size:19px;font-weight:500;line-height:1.25;letter-spacing:-.01em;margin:0}
 .sub{color:var(--quiet);font-size:14px;margin:2px 0 16px}
-.pair{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:0 0 20px}
+.pair{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;align-items:start;margin:0 0 20px}
 .cv{position:relative;display:block;aspect-ratio:1;border-radius:50%;overflow:hidden;background:#090909;isolation:isolate}
 .cv img{position:absolute;inset:0;width:100%;height:100%;display:block}
 .pair figure,.row figure{margin:0;display:grid;gap:8px;justify-items:center;text-align:center;font-size:14px;line-height:1.25}
@@ -37,9 +37,12 @@ h2{font-size:19px;font-weight:500;line-height:1.25;letter-spacing:-.01em;margin:
 .who img{width:64px;height:64px;border-radius:50%;display:block}
 .who b{display:block;font-size:15px;font-weight:600;line-height:1.3}
 .who span{display:block;color:var(--meta);font-size:13px;line-height:1.35}
-.row{display:flex;gap:18px}
+.row{display:flex;gap:12px}
+.main{margin-top:12px}.mainh{margin:0 0 12px;font-size:13px;line-height:1.35;color:var(--meta)}.mainh b{display:block;font-size:15px;font-weight:600;color:var(--txt)}
+.four{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.four figure{margin:0;text-align:center;font-size:13px;line-height:1.25}.four .ring{display:block;margin:0 0 7px}
 .row .ring{width:70px}
-.row figcaption{font-size:13px}
+.row figcaption{font-size:13px;width:80px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.new{display:inline-block;margin-right:8px;padding:0 9px;border-radius:99px;background:var(--amber);color:#090909;font-size:13px;font-weight:600;letter-spacing:0;vertical-align:1px}
 fieldset{border:0;margin:0;padding:0}
 legend{float:left;width:100%;padding:0}
 legend + *{clear:both}
@@ -50,9 +53,11 @@ legend + *{clear:both}
 .tile input{position:absolute;opacity:0;width:1px;height:1px;margin:0}
 .t{display:grid;justify-items:center;gap:9px;padding:12px 6px 11px;border-radius:14px;text-align:center;font-size:14px;line-height:1.25;color:var(--meta);transition:background-color .15s var(--ease),box-shadow .15s var(--ease)}
 .t .cv{width:min(100%,88px);box-shadow:0 0 0 1px rgba(255,255,255,.1)}
+@media (min-width:621px){.tiles.g-tips{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media (min-width:1080px){.tiles{grid-template-columns:repeat(7,minmax(0,1fr))}}
-.g-style{grid-template-columns:repeat(4,minmax(0,1fr))}.g-bg{grid-template-columns:repeat(5,minmax(0,1fr))}
-.g-style .cv,.g-bg .cv{width:min(100%,124px)}
+.g-style,.g-bg{grid-template-columns:repeat(5,minmax(0,1fr))}.g-main{grid-template-columns:repeat(3,minmax(0,1fr))}
+.g-style .cv,.g-bg .cv{width:min(100%,112px)}.g-main .cv{width:min(100%,124px)}
+.lab{grid-column:1/-1;margin:14px 8px 2px;font-size:15px;font-weight:500;color:var(--txt)}.lab:first-child{margin-top:0}
 @media (hover:hover){.tile:hover .t{background:#1c1c1c}}
 .tile input:checked + .t{background:#1f1a12;box-shadow:inset 0 0 0 2px var(--amber);color:var(--txt)}
 .tile input:focus-visible + .t{outline:2px solid #fff;outline-offset:2px}
@@ -78,10 +83,10 @@ legend + *{clear:both}
 .card{padding:18px 14px}
 .tiles{grid-template-columns:repeat(auto-fill,minmax(82px,1fr));gap:4px;margin:0 -6px}
 .t{padding:10px 4px;font-size:13px}
-.g-style,.g-bg{grid-template-columns:repeat(2,minmax(0,1fr))}
-body{padding-bottom:172px}
+.g-style,.g-bg,.g-main{grid-template-columns:repeat(2,minmax(0,1fr))}
+body{padding-bottom:200px}
 .bar-in{grid-template-columns:auto minmax(0,1fr);gap:10px 12px}
-.mini .cv{width:44px}.sum{font-size:14px}
+.mini{gap:5px}.mini .cv{width:40px}.sum{font-size:14px}
 #copy{grid-column:1/-1;width:100%}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
@@ -90,32 +95,36 @@ body{padding-bottom:172px}
 <body>
 <main>
 <header>
-<h1>Pick the Nova highlight covers</h1>
+<h1>Pick the highlight covers</h1>
 <ol class="steps">
-<li><b>Make your selection</b><span>One Wins icon, one Stories icon, one icon style and one background.</span></li>
-<li><b>Press Copy my selection</b><span>The button at the bottom copies all four picks for you.</span></li>
+<li><b>Make your selection</b><span>For Nova: three icons, one icon style and one background. For the main page: one look.</span></li>
+<li><b>Press Copy my selection</b><span>The button at the bottom copies all your picks for you.</span></li>
 <li><b>Paste it and send it back</b><span>Paste into the chat where you got this link, then send.</span></li>
 </ol>
 </header>
 <div class="cols">
 <section class="card look" aria-labelledby="h-look">
-<h2 id="h-look">Your covers</h2><p class="sub">These change as you pick</p>
+<h2 id="h-look">Your Nova covers</h2><p class="sub">These change as you pick</p>
 <div class="pair">
 <figure><span class="ring" style="display:block"><span class="cv" data-live="wins"></span></span><figcaption>Wins<small data-name="wins"></small></figcaption></figure>
 <figure><span class="ring" style="display:block"><span class="cv" data-live="stories"></span></span><figcaption>Stories<small data-name="stories"></small></figcaption></figure>
+<figure><span class="ring" style="display:block"><span class="cv" data-live="tips"></span></span><figcaption>Admission officer tips<small data-name="tips"></small></figcaption></figure>
 </div>
 <div class="phone">
 <div class="who"><img src="img/nova-profile.png" alt="" width="64" height="64"><p style="margin:0"><b>Nova by Ambitio</b><span>How they look on the profile</span></p></div>
 <div class="row">
 <figure><span class="ring"><span class="cv" data-live="wins"></span></span><figcaption>Wins</figcaption></figure>
 <figure><span class="ring"><span class="cv" data-live="stories"></span></span><figcaption>Stories</figcaption></figure>
+<figure><span class="ring"><span class="cv" data-live="tips"></span></span><figcaption>Admission officer tips</figcaption></figure>
 </div></div>
+<div class="phone main"><p class="mainh"><b>Ambitio, main page</b><span data-name="main"></span></p>
+<div class="four" id="four"></div></div>
 </section>
 <div id="groups"></div>
 </div>
 </main>
 <div class="bar"><div class="bar-in">
-<div class="mini" aria-hidden="true"><span class="cv" data-live="wins"></span><span class="cv" data-live="stories"></span></div>
+<div class="mini" aria-hidden="true"><span class="cv" data-live="wins"></span><span class="cv" data-live="stories"></span><span class="cv" data-live="tips"></span></div>
 <p class="sum"><b id="s1"></b><span id="s2"></span></p>
 <button type="button" id="copy">Copy my selection</button>
 <p id="msg" role="status"></p>
@@ -123,13 +132,17 @@ body{padding-bottom:172px}
 </div></div>
 <script>
 {
-const D = {"wins": [["S1", "Trophy"], ["S11", "Medal"], ["S21", "Crown"], ["S20", "Summit"], ["A2", "Admit ticket"], ["S5", "Rocket"], ["A10", "Seal"], ["A1", "Acceptance letter"], ["W1", "Podium"], ["W2", "Laurel"], ["W3", "Star shield"], ["W4", "Bullseye"], ["W5", "Finish flag"], ["W6", "Diamond"]], "stories": [["N1", "Quote"], ["P21", "Book"], ["N2", "Play"], ["N3", "Microphone"], ["S12", "Review"], ["N4", "Camera"], ["N5", "Clapperboard"], ["N6", "Photo"], ["T1", "Conversation"], ["T2", "Story card"], ["T3", "Headphones"], ["T4", "Film strip"], ["T5", "Journey"], ["T6", "Journal"]], "styles": [["amber", "Amber"], ["whitetop", "White top"], ["spot", "Spotlight"], ["side", "Side light"], ["cream", "Cream gold"], ["below", "Lit from below"], ["core", "Inner glow"], ["halo", "Strong glow"]], "bgs": [["graphite_glow", "Graphite glow"], ["black", "Nova black"], ["graphite", "Graphite"], ["rising", "Rising glow"], ["sunrise", "Sunrise"], ["halo", "Halo"], ["top", "Top light"], ["corner", "Corner light"], ["rim", "Edge glow"], ["deep", "Deep amber"]]};
+const D = {"wins": [["S1", "Trophy"], ["S11", "Medal"], ["S21", "Crown"], ["S20", "Summit"], ["A2", "Admit ticket"], ["S5", "Rocket"], ["A10", "Seal"], ["A1", "Acceptance letter"], ["W1", "Podium"], ["W2", "Laurel"], ["W3", "Star shield"], ["W4", "Bullseye"], ["W5", "Finish flag"], ["W6", "Diamond"]], "stories": [["N1", "Quote"], ["P21", "Book"], ["N2", "Play"], ["N3", "Microphone"], ["S12", "Review"], ["N4", "Camera"], ["N5", "Clapperboard"], ["N6", "Photo"], ["T1", "Conversation"], ["T2", "Story card"], ["T3", "Headphones"], ["T4", "Film strip"], ["T5", "Journey"], ["T6", "Journal"]], "tips": [["O1", "Officer badge"], ["O2", "Bright idea"], ["O3", "Application review"], ["O4", "Checklist"], ["O5", "University says"], ["O6", "Officer's advice"], ["O7", "Margin notes"], ["O8", "Reading glasses"]], "styles": [["white", "White"], ["warmwhite", "Warm white"], ["whiteglow", "White glow"], ["amber", "Amber"], ["whitetop", "White top"], ["spot", "Spotlight"], ["side", "Side light"], ["cream", "Cream gold"], ["below", "Lit from below"], ["core", "Inner glow"], ["halo", "Strong glow"]], "bgs": [["amber", "Amber gradient"], ["amberlight", "Amber with light"], ["amberblack", "Amber to black"], ["blackamber", "Black to amber"], ["graphite_glow", "Graphite glow"], ["black", "Nova black"], ["graphite", "Graphite"], ["rising", "Rising glow"], ["sunrise", "Sunrise"], ["halo", "Halo"], ["top", "Top light"], ["corner", "Corner light"], ["rim", "Edge glow"], ["deep", "Deep amber"]], "white": ["white", "warmwhite", "whiteglow"], "gradient": ["amber", "amberlight", "amberblack", "blackamber"], "looks": [["brand", "Brand gradient", "m_brand", "m_white"], ["light", "Brand gradient with light", "m_light", "m_rose"], ["glow", "Brand gradient, glowing icon", "m_brand", "m_glow"], ["deep", "Deep red", "m_deep", "m_white"], ["dark", "Black with red glow", "m_dark", "m_rose"], ["now", "Current", "m_now", "m_now"]], "main": [["P10", "PhD Admits"], ["P20", "PG Admits"], ["M21", "UG Admits"], ["S20", "Success Stories"]]};
 const GROUPS = [
   { key: "wins", title: "Wins icon", sub: "Which icon says winning best?", list: D.wins },
   { key: "stories", title: "Stories icon", sub: "Which icon says student stories best?", list: D.stories },
-  { key: "style", title: "Icon style", sub: "How the light falls on the icon. Used on both covers.", list: D.styles },
-  { key: "bg", title: "Background", sub: "The glow behind the icon. Used on both covers.", list: D.bgs },
+  { key: "tips", title: "Admission officer tips", sub: "Which icon says advice from an admission officer best?", list: D.tips },
+  { key: "style", title: "Icon style", isNew: true, sub: "White icons, or amber ones on black. Used on all three Nova covers.", list: D.styles, labels: { [D.styles[0][0]]: "White icons", amber: "Amber icons" } },
+  { key: "bg", title: "Background", isNew: true, sub: "Used on all three Nova covers. Brand gradients go with white icons only.", list: D.bgs, labels: { [D.bgs[0][0]]: "Brand gradient", graphite_glow: "Black with light" } },
+  { key: "main", title: "Main page look", isNew: true, sub: "The four covers on the main Ambitio page. The icons stay the same.", list: D.looks },
 ];
+// the order inside a selection link. Tips comes last, so links copied before it was added still open the right picks
+const LINK = ["wins", "stories", "style", "bg", "tips", "main"];
 const KEY = "nova-covers-21", $ = (id) => document.getElementById(id);
 const S = Object.fromEntries(GROUPS.map((g) => [g.key, g.list[0][0]]));
 const has = (g, v) => g.list.some(([c]) => c === v);
@@ -138,10 +151,15 @@ const name = (k) => GROUPS.find((g) => g.key === k).list.find(([c]) => c === S[k
 const fromLink = decodeURIComponent(location.hash.slice(1)).split("-");
 let saved = {};
 try { saved = JSON.parse(localStorage.getItem(KEY) || "{}") || {}; } catch (e) {}
-GROUPS.forEach((g, i) => { for (const v of [saved[g.key], fromLink[i]]) if (has(g, v)) S[g.key] = v; });
+GROUPS.forEach((g) => { for (const v of [saved[g.key], fromLink[LINK.indexOf(g.key)]]) if (has(g, v)) S[g.key] = v; });
+
+// amber icons disappear on an amber gradient, so those two are never paired
+const clash = (style, bg) => D.gradient.includes(bg) && !D.white.includes(style);
+if (clash(S.style, S.bg)) S.style = D.white[0];
+$("four").innerHTML = D.main.map(([c, n]) => `<figure><span class="ring"><span class="cv" data-main="${c}"></span></span>${n}</figure>`).join("");
 
 $("groups").innerHTML = GROUPS.map((g) => `<section class="card"><fieldset><legend><span class="head"><h2>${g.title}</h2><span class="now" data-name="${g.key}"></span></span></legend>
-<p class="sub">${g.sub}</p><div class="tiles g-${g.key}">${g.list.map(([c, n]) => `<label class="tile"><input type="radio" name="${g.key}" value="${c}"><span class="t"><span class="cv" data-group="${g.key}" data-code="${c}"></span>${n}</span></label>`).join("")}</div></fieldset></section>`).join("");
+<p class="sub">${g.isNew ? '<span class="new">New</span>' : ""}${g.sub}</p><div class="tiles g-${g.key}">${g.list.map(([c, n]) => `${g.labels && g.labels[c] ? `<p class="lab">${g.labels[c]}</p>` : ""}<label class="tile"><input type="radio" name="${g.key}" value="${c}"><span class="t"><span class="cv" data-group="${g.key}" data-code="${c}"></span>${n}</span></label>`).join("")}</div></fieldset></section>`).join("");
 
 function put(el, bg, icon, style) {
   if (!el.firstChild) el.innerHTML = '<img alt="" decoding="async"><img alt="" decoding="async">';
@@ -149,24 +167,34 @@ function put(el, bg, icon, style) {
   if (b.getAttribute("src") !== bs) b.setAttribute("src", bs);
   if (i.getAttribute("src") !== is) i.setAttribute("src", is);
 }
+const look = (c) => D.looks.find(([k]) => k === c);
 function render() {
+  for (const el of document.querySelectorAll("[data-main]")) { const [, , b, s] = look(S.main); put(el, b, el.dataset.main, s); }
   for (const el of document.querySelectorAll("[data-live]")) put(el, S.bg, S[el.dataset.live], S.style);
   for (const el of document.querySelectorAll("[data-group]")) {
     const g = el.dataset.group, c = el.dataset.code;
-    put(el, g === "bg" ? c : S.bg, g === "wins" || g === "stories" ? c : S.wins, g === "style" ? c : S.style);
+    if (g === "main") { const [, , b, s] = look(c); put(el, b, "P20", s); continue; }
+    const bg = g === "bg" ? c : S.bg, st = g === "style" ? c : S.style, no = clash(st, bg);
+    put(el, no && g === "style" ? "graphite_glow" : bg, g === "wins" || g === "stories" || g === "tips" ? c : S.wins, no && g === "bg" ? D.white[0] : st);
   }
   for (const el of document.querySelectorAll("[data-name]")) el.textContent = name(el.dataset.name);
   for (const k of Object.keys(S)) document.querySelector(`input[name=${k}][value="${S[k]}"]`).checked = true;
-  $("s1").textContent = `${name("wins")} and ${name("stories")}`;
-  $("s2").textContent = `${name("style")}, ${name("bg")}`;
+  $("s1").textContent = `${name("wins")}, ${name("stories")}, ${name("tips")}`;
+  $("s2").textContent = `${name("style")}, ${name("bg")}. Main page: ${name("main")}`;
   $("copy").textContent = "Copy my selection"; $("msg").textContent = ""; $("manual").hidden = true;
 }
 function text() {
-  const link = location.protocol.startsWith("http") ? `\nSee it: ${location.origin}${location.pathname}#${GROUPS.map((g) => S[g.key]).join("-")}` : "";
-  return `My picks for the Nova highlight covers\nWins icon: ${name("wins")}\nStories icon: ${name("stories")}\nIcon style: ${name("style")}\nBackground: ${name("bg")}${link}`;
+  const link = location.protocol.startsWith("http") ? `\nSee it: ${location.origin}${location.pathname}#${LINK.map((k) => S[k]).join("-")}` : "";
+  return `My picks for the highlight covers\n\nNova\nWins icon: ${name("wins")}\nStories icon: ${name("stories")}\nAdmission officer tips icon: ${name("tips")}\nIcon style: ${name("style")}\nBackground: ${name("bg")}\n\nMain Ambitio page\nLook: ${name("main")}\n${link}`;
 }
 $("groups").addEventListener("change", (e) => {
-  S[e.target.name] = e.target.value; render();
+  S[e.target.name] = e.target.value;
+  let note = "";
+  if (clash(S.style, S.bg)) {
+    if (e.target.name === "bg") { S.style = D.white[0]; note = "Brand gradients need white icons, so the icon style is now White."; }
+    else { S.bg = "graphite_glow"; note = "Amber icons need a black background, so it is now Graphite glow."; }
+  }
+  render(); $("msg").textContent = note;
   if (location.hash) history.replaceState(null, "", location.pathname);  // their own picks now, not the link's
   try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (err) {}
 });
